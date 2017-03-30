@@ -1,2 +1,3 @@
 - [Correspondence table with official version](https://github.com/weseek/crowi-plus/wiki/Correspondence-table-with-official-version)
+- [Additional Features](https://github.com/weseek/crowi-plus/wiki/Additional-Features)
 - [Question and Answers](https://github.com/weseek/crowi-plus/wiki/Question-and-Answers)
