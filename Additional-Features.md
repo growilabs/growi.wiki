@@ -1,5 +1,5 @@
 Available to create link with `[/...]`
----------------------------------------
+======================================
 
 - New square brackets syntax (`[/...]`) provides the way to create link to top level pages
   - It was impossible with the usual angle brackets syntax (`</.../...>`)
@@ -10,13 +10,16 @@ Available to create link with `[/...]`
 
 
 Available to switch whether LineBreaks is ON/OFF
-------------------------------------------------
+================================================
 
 - Disabling LineBreaks helps users to write some complex texts like HTML.
 
 |Admin Page|
 |-|
 |<img src="https://cloud.githubusercontent.com/assets/1638767/24574517/02ad6fa8-16cf-11e7-8a92-071b6c0dc2c0.PNG" width="600">|
+
+Example
+--------
 
 |LineBreaks ON|
 |:-:|
