@@ -16,7 +16,7 @@ Available to switch whether LineBreaks is ON/OFF
 
 |Admin Page|
 |-|
-|<a href="https://cloud.githubusercontent.com/assets/1638767/24574517/02ad6fa8-16cf-11e7-8a92-071b6c0dc2c0.PNG"><img src="https://cloud.githubusercontent.com/assets/1638767/24574517/02ad6fa8-16cf-11e7-8a92-071b6c0dc2c0.PNG" width="600"></a>|
+|[![ON/OFF on Admin Page](https://cloud.githubusercontent.com/assets/1638767/24574517/02ad6fa8-16cf-11e7-8a92-071b6c0dc2c0.PNG)](https://cloud.githubusercontent.com/assets/1638767/24574517/02ad6fa8-16cf-11e7-8a92-071b6c0dc2c0.PNG)|
 
 Example
 --------
