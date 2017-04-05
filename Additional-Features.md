@@ -9,6 +9,14 @@ Available to create link with `[/...]`
 |![example](https://cloud.githubusercontent.com/assets/1638767/24499933/6b266ca8-157e-11e7-99b5-60f49ad4c22c.PNG)|
 
 
+Available to create pages from '/'
+==================================
+
+|Example|
+|-|
+|![example](https://cloud.githubusercontent.com/assets/1638767/24729267/5856ce0a-1a98-11e7-968d-b11c41237708.PNG)
+
+
 Available to switch whether LineBreaks is ON/OFF
 ================================================
 
