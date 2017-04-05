@@ -14,7 +14,7 @@ Available to create pages from '/'
 
 |Example|
 |-|
-|![example](![default](https://cloud.githubusercontent.com/assets/1638767/24729671/457a9062-1a9a-11e7-88a4-18e9d0af9ce6.PNG))
+|![example](https://cloud.githubusercontent.com/assets/1638767/24729671/457a9062-1a9a-11e7-88a4-18e9d0af9ce6.PNG)
 
 
 Available to switch whether LineBreaks is ON/OFF
