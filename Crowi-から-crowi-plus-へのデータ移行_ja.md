@@ -39,8 +39,7 @@
     docker run --rm -v crowiplus_crowi_data:/data -v $(pwd):/backup crowiplus_app cp -rp /backup/uploads /data/
     ```
 
-留意点
------
+### 留意点
 
-* bakudankun/crowi はデフォルトでアップロードファイルの取り扱いが `FILE_UPLOAD=local` になっている
-* 同様の環境で動かすには、データを移した上で crowi-plus 側の起動時の環境変数に `FILE_UPLOAD=local` を入れる
+- bakudankun/crowi はデフォルトでアップロードファイルの取り扱いが `FILE_UPLOAD=local` になっている
+- 同様の環境で動かすには、データを移した上で crowi-plus 側の起動時の環境変数に `FILE_UPLOAD=local` を入れる
