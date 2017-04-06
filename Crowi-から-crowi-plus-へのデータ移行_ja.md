@@ -1,10 +1,10 @@
-[bakudankun/crowi] から [weseek/crowi-plus-docker-compose] への移行
-==================================================================
-
+# [bakudankun/crowi](https://github.com/crowi/docker-crowi) から [weseek/crowi-plus-docker-compose](https://github.com/weseek/crowi-plus-docker-compose) への移行
 
 DB のデータ移行
-======================================
-あらかじめ Crowi と Crowi-plus のコンテナが起動していること
+--------------
+
+
+1. Crowi と crowi-plus のコンテナを起動しておく
 1. Crowi から mongodump を使い DB のデータのバックアップを取る
     * crowi_mongo_1 はバックアップ対象の Crowi のコンテナ名に置き換える
 
@@ -21,10 +21,10 @@ DB のデータ移行
 
 3. crowi-plus を再起動する
 
-uploads フォルダのデータ移行
-======================================
+アップロードファイルのデータ移行
+-------------------------
 
-1. Crowi から uploads のデータのバックアップを取る
+1. Crowi から uploads のバックアップを取る
     * crowi_crowi_data および bakudankun/crowi はバックアップ対象の Crowi の Docker Volume 名および Docker image 名に置き換える
 
     ```bash
