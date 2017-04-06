@@ -1,6 +1,6 @@
 - [Correspondence table with official version](https://github.com/weseek/crowi-plus/wiki/Correspondence-table-with-official-version)
 - [Run crowi-plus with Docker Compose](https://github.com/weseek/crowi-plus/wiki/Run-crowi-plus-with-Docker-Compose)
   - [【WIP】Migration data from Crowi to Crowi plus_en](https://github.com/weseek/crowi-plus/wiki/%E3%80%90WIP%E3%80%91Migration-data-from-Crowi-to-Crowi-plus_en)
-  - [Crowi から Crowi plus へのデータ移行方法_ja](https://github.com/weseek/crowi-plus/wiki/Crowi-%E3%81%8B%E3%82%89-Crowi-plus-%E3%81%B8%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C%E6%96%B9%E6%B3%95_ja)
+  - [bakudankun crowi から weseek crowi plus docker compose へのデータ移行方法_ja](https://github.com/weseek/crowi-plus/wiki/bakudankun crowi から weseek crowi plus docker compose へのデータ移行方法_ja)
 - [Additional Features](https://github.com/weseek/crowi-plus/wiki/Additional-Features)
 - [Question and Answers](https://github.com/weseek/crowi-plus/wiki/Question-and-Answers)
