@@ -17,10 +17,10 @@ Available to create pages from '/'
 |![example](https://cloud.githubusercontent.com/assets/1638767/24729671/457a9062-1a9a-11e7-88a4-18e9d0af9ce6.PNG)
 
 
-Available to switch whether LineBreaks is ON/OFF
-================================================
+Available to switch whether LineBreaks option is ON/OFF
+=======================================================
 
-- Disabling LineBreaks helps users to write some complex texts like HTML.
+- Disabling LineBreaks option helps users to write some complex texts like HTML.
 
 |Admin Page|
 |-|
@@ -33,6 +33,6 @@ Example
 |:-:|
 |[![LineBreaks ON](https://cloud.githubusercontent.com/assets/1638767/24574513/fef50966-16ce-11e7-9907-dd95612bc28e.PNG)](https://cloud.githubusercontent.com/assets/1638767/24574513/fef50966-16ce-11e7-9907-dd95612bc28e.PNG)|
 
-|LineBreak OFF|
+|LineBreaks OFF|
 |:-:|
 |[![LineBreaks OFF](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)|
