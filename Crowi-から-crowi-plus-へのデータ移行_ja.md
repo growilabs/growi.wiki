@@ -25,8 +25,8 @@
 
 ### アップロードファイルのデータ移行
 
-- bakudankun/crowi はデフォルトでアップロードファイルの取り扱いが `FILE_UPLOAD=local` になっている
-- 同様の環境で動かすには、データを移した上で crowi-plus 側の起動時の環境変数に `FILE_UPLOAD=local` を入れる
+bakudankun/crowi はデフォルトでアップロードファイルの取り扱いが `FILE_UPLOAD=local` になっている  
+同様の環境で動かすには、データを移した上で crowi-plus 側の起動時の環境変数に `FILE_UPLOAD=local` を入れる
 
 1. Crowi から uploads のバックアップを取る
     * crowi_crowi_data および bakudankun/crowi はバックアップ対象の Crowi の Docker Volume 名および Docker image 名に置き換える
