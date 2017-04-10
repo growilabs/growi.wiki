@@ -9,6 +9,14 @@ Available to create link with `[/...]`
 |![example](https://cloud.githubusercontent.com/assets/1638767/24499933/6b266ca8-157e-11e7-99b5-60f49ad4c22c.PNG)|
 
 
+Available to specify Custom CSS
+================================
+
+|Example|
+|-|
+|![image](https://cloud.githubusercontent.com/assets/1638767/24854470/89ed578e-1e19-11e7-90fb-f1c58e9863fd.png)|
+
+
 Available to create pages from '/'
 ==================================
 
