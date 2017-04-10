@@ -14,7 +14,7 @@ Available to specify Custom CSS
 
 |Example|
 |-|
-|![image](https://cloud.githubusercontent.com/assets/1638767/24854470/89ed578e-1e19-11e7-90fb-f1c58e9863fd.png)|
+|[![image](https://cloud.githubusercontent.com/assets/1638767/24854470/89ed578e-1e19-11e7-90fb-f1c58e9863fd.png)](https://cloud.githubusercontent.com/assets/1638767/24854470/89ed578e-1e19-11e7-90fb-f1c58e9863fd.png)|
 
 
 Available to create pages from '/'
