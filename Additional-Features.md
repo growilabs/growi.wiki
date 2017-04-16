@@ -48,7 +48,7 @@ Example
 Available to use [Gravater](https://gravatar.com/) for Profile Image
 =====================================================================
 
-|Example|
+|Personal Settings Page|
 |:--:|
 |![image](https://cloud.githubusercontent.com/assets/1638767/25072540/d82c2ac8-230b-11e7-9455-196881fc1094.png)|
 
