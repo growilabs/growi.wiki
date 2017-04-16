@@ -55,16 +55,16 @@ Available to use [Gravater](https://gravatar.com/) for Profile Image
 Prevents preprocessor from making bad things in code blocks
 ===========================================================
 
-* emoji, linker, etc... is working in code blocks unfortunately...
-
 Example
 --------
 
 |Official Crowi|
 |:-:|
-|[![Official Crowi](https://cloud.githubusercontent.com/assets/1638767/25067829/5afc780e-228a-11e7-9b70-c3e1979d81dc.png)](https://cloud.githubusercontent.com/assets/1638767/25067829/5afc780e-228a-11e7-9b70-c3e1979d81dc.png)|
+|[![Official Crowi](https://cloud.githubusercontent.com/assets/1638767/25067829/5afc780e-228a-11e7-9b70-c3e1979d81dc.png)](https://cloud.githubusercontent.com/assets/1638767/25067829/5afc780e-228a-11e7-9b70-c3e1979d81dc.png)
+emoji, linker, etc... is working in code blocks unfortunately...|
 
 |crowi-plus|
 |:-:|
-|[![crowi-plus](https://cloud.githubusercontent.com/assets/1638767/25067843/a3a1ce10-228a-11e7-9692-bac3bbc33203.png)](https://cloud.githubusercontent.com/assets/1638767/25067843/a3a1ce10-228a-11e7-9692-bac3bbc33203.png)|
+|[![crowi-plus](https://cloud.githubusercontent.com/assets/1638767/25067843/a3a1ce10-228a-11e7-9692-bac3bbc33203.png)](https://cloud.githubusercontent.com/assets/1638767/25067843/a3a1ce10-228a-11e7-9692-bac3bbc33203.png)
+Everything is fine!|
 
