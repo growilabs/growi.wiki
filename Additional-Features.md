@@ -44,3 +44,23 @@ Example
 |LineBreaks OFF|
 |:-:|
 |[![LineBreaks OFF](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)|
+
+Prevent emoji, linker, etc pre processors in code blocks
+=========================================================
+
+Example
+--------
+
+|Official Crowi|
+|:-:|
+|[![Official Crowi](https://cloud.githubusercontent.com/assets/1638767/25067778/e5406fe0-2288-11e7-896d-c746d6713fd7.png)](https://cloud.githubusercontent.com/assets/1638767/25067778/e5406fe0-2288-11e7-896d-c746d6713fd7.png)|
+
+|crowi-plus|
+|:-:|
+|[![crowi-plus](https://cloud.githubusercontent.com/assets/1638767/25067796/2b1f47b6-2289-11e7-90f2-f12c2ac9d2e9.png)(https://cloud.githubusercontent.com/assets/1638767/25067796/2b1f47b6-2289-11e7-90f2-f12c2ac9d2e9.png)|
+
+
+
+
+
+
