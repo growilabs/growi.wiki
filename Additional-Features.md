@@ -45,8 +45,8 @@ Example
 |:-:|
 |[![LineBreaks OFF](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)|
 
-Available to use Gravater for Profile Image
-============================================
+Available to use [Gravater](https://gravatar.com/) for Profile Image
+=====================================================================
 
 |Example|
 |:--:|
