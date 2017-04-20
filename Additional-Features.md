@@ -9,6 +9,14 @@ Available to create link with `[/...]`
 |![example](https://cloud.githubusercontent.com/assets/1638767/24499933/6b266ca8-157e-11e7-99b5-60f49ad4c22c.PNG)|
 
 
+Available to create pages from '/'
+==================================
+
+|Example|
+|-|
+|![example](https://cloud.githubusercontent.com/assets/1638767/24729671/457a9062-1a9a-11e7-88a4-18e9d0af9ce6.PNG)
+
+
 Easy to copy page title to clipboard
 =====================================
 
@@ -23,14 +31,6 @@ Available to specify Custom CSS
 |Example|
 |-|
 |[![image](https://cloud.githubusercontent.com/assets/1638767/24854470/89ed578e-1e19-11e7-90fb-f1c58e9863fd.png)](https://cloud.githubusercontent.com/assets/1638767/24854470/89ed578e-1e19-11e7-90fb-f1c58e9863fd.png)|
-
-
-Available to create pages from '/'
-==================================
-
-|Example|
-|-|
-|![example](https://cloud.githubusercontent.com/assets/1638767/24729671/457a9062-1a9a-11e7-88a4-18e9d0af9ce6.PNG)
 
 
 Available to switch whether LineBreaks option is ON/OFF
