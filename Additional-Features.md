@@ -9,8 +9,8 @@ Available to create link with `[/...]`
 |![example](https://cloud.githubusercontent.com/assets/1638767/24499933/6b266ca8-157e-11e7-99b5-60f49ad4c22c.PNG)|
 
 
-Easy to copy page title
-========================
+Easy to copy page title to clipboard
+=====================================
 
 |Example|
 |-|
