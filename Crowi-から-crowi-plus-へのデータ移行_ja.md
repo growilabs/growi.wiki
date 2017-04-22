@@ -11,15 +11,16 @@
     * crowi_mongo_1 はバックアップ対象の Crowi のコンテナ名に置き換える
 
     ```bash
-    docker run -it --rm --link crowi_mongo_1 --network crowi_default --volume $(pwd):/backup mongo bash
-    mongodump --host crowi_mongo_1 --db crowi --out /backup
+    # docker run -it --rm --link crowi_mongo_1 --network crowi_default --volume $(pwd):/backup mongo bash
+    # mongodump --host crowi_mongo_1 --db crowi --out /backup
     ```
 
 2. Crowi-plus へバックアップデータのリストアをする
     * crowiplus_mongo_1 はリストア対象の Crowi-plus のコンテナ名に置き換える
 
     ```bash
-    docker run --rm --link crowiplus_mongo_1 --network crowiplus_default  --volume $(pwd):/backup mongo mongorestore -v --host crowiplus_mongo_1 --db crowi backup/crowi
+    # docker run -it --rm --link crowiplus_mongo_1 --network crowiplus_default  --volume $(pwd):/backup mongo bash
+    # mongorestore -v --host crowiplus_mongo_1 --db crowi backup/crowi
     ```
 
 3. crowi-plus を再起動する
