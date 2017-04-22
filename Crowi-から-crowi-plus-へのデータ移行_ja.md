@@ -11,7 +11,8 @@
     * crowi_mongo_1 はバックアップ対象の Crowi のコンテナ名に置き換える
 
     ```bash
-    docker run --rm --link crowi_mongo_1 --network crowi_default --volume $(pwd):/backup mongo mongodump --host crowi_mongo_1 --db crowi --out /backup
+    docker run -it --rm --link crowi_mongo_1 --network crowi_default --volume $(pwd):/backup mongo bash
+    mongodump --host crowi_mongo_1 --db crowi --out /backup
     ```
 
 2. Crowi-plus へバックアップデータのリストアをする
