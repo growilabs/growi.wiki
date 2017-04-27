@@ -76,3 +76,16 @@ emoji, linker, etc... is working in code blocks unfortunately...|
 |[![crowi-plus](https://cloud.githubusercontent.com/assets/1638767/25067843/a3a1ce10-228a-11e7-9692-bac3bbc33203.png)](https://cloud.githubusercontent.com/assets/1638767/25067843/a3a1ce10-228a-11e7-9692-bac3bbc33203.png)
 Everything is fine!|
 
+
+More intelligent search
+========================
+
+|Example1|
+|:-:|
+|![search-ng](https://cloud.githubusercontent.com/assets/1638767/25486911/8e5482d4-2b9d-11e7-83a4-6ffe95d251df.png)
+Ngram|
+
+|Example2|
+|:-:|
+|![search-12](https://cloud.githubusercontent.com/assets/1638767/25486915/90e8eb70-2b9d-11e7-825a-8e9b7139fa93.png)
+Resolve Zenkaku Hankaku fluctuation|
