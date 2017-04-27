@@ -13,7 +13,7 @@ More intelligent search
 |:-:|
 |![gif](https://cloud.githubusercontent.com/assets/1638767/25504285/44411a0a-2bd8-11e7-92ca-01107a09d4a3.gif)|
 
-Available to create link with `[/...]`
+Enabled to create link with `[/...]`
 ======================================
 
 - New square brackets syntax (`[/...]`) provides the way to create link to top level pages
@@ -24,7 +24,7 @@ Available to create link with `[/...]`
 |![example](https://cloud.githubusercontent.com/assets/1638767/24499933/6b266ca8-157e-11e7-99b5-60f49ad4c22c.PNG)|
 
 
-Available to create pages from '/'
+Enabled to create pages from '/'
 ==================================
 
 |Example|
@@ -40,7 +40,7 @@ Easy to copy page title to clipboard
 |![example](https://cloud.githubusercontent.com/assets/1638767/25239968/993c36c2-262c-11e7-8d4d-11f8c7c3b029.png)|
 
 
-Available to specify Custom CSS
+Enabled to specify Custom CSS
 ================================
 
 |Example|
@@ -48,7 +48,7 @@ Available to specify Custom CSS
 |[![image](https://cloud.githubusercontent.com/assets/1638767/24854470/89ed578e-1e19-11e7-90fb-f1c58e9863fd.png)](https://cloud.githubusercontent.com/assets/1638767/24854470/89ed578e-1e19-11e7-90fb-f1c58e9863fd.png)|
 
 
-Available to switch whether LineBreaks option is ON/OFF
+Enabled to switch whether LineBreaks option is ON/OFF
 =======================================================
 
 - Disabling LineBreaks option helps users to write some complex texts like HTML.
@@ -70,7 +70,7 @@ LineBreaks is useful. But sometimes annoying...|
 |[![LineBreaks OFF](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)
 Awesome!|
 
-Available to use [Gravater](https://gravatar.com/) for Profile Image
+Enabled to use [Gravater](https://gravatar.com/) for Profile Image
 =====================================================================
 
 |Personal Settings Page|
