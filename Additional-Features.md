@@ -47,11 +47,13 @@ Example
 
 |LineBreaks ON|
 |:-:|
-|[![LineBreaks ON](https://cloud.githubusercontent.com/assets/1638767/24574513/fef50966-16ce-11e7-9907-dd95612bc28e.PNG)](https://cloud.githubusercontent.com/assets/1638767/24574513/fef50966-16ce-11e7-9907-dd95612bc28e.PNG)|
+|[![LineBreaks ON](https://cloud.githubusercontent.com/assets/1638767/24574513/fef50966-16ce-11e7-9907-dd95612bc28e.PNG)](https://cloud.githubusercontent.com/assets/1638767/24574513/fef50966-16ce-11e7-9907-dd95612bc28e.PNG)
+LineBreaks is useful. But sometimes annoying...|
 
 |LineBreaks OFF|
 |:-:|
-|[![LineBreaks OFF](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)|
+|[![LineBreaks OFF](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)
+Awesome!|
 
 Available to use [Gravater](https://gravatar.com/) for Profile Image
 =====================================================================
