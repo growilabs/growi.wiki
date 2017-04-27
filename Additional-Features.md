@@ -12,7 +12,7 @@ Ngram|
 
 |Support Keyboard Navigation|
 |:-:|
-|![gif](https://cloud.githubusercontent.com/assets/1638767/25503764/70361c7a-2bd6-11e7-8907-2dba9b7e9727.gif)|
+|![gif](https://cloud.githubusercontent.com/assets/1638767/25504285/44411a0a-2bd8-11e7-92ca-01107a09d4a3.gif)|
 
 Available to create link with `[/...]`
 ======================================
