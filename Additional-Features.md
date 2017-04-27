@@ -3,8 +3,7 @@ More intelligent search
 
 |NGram|
 |:-:|
-|![search-ng](https://cloud.githubusercontent.com/assets/1638767/25486911/8e5482d4-2b9d-11e7-83a4-6ffe95d251df.png)
-Ngram|
+|![search-ng](https://cloud.githubusercontent.com/assets/1638767/25486911/8e5482d4-2b9d-11e7-83a4-6ffe95d251df.png)|
 
 |Resolve Zenkaku Hankaku fluctuation|
 |:-:|
