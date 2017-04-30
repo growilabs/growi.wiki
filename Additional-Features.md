@@ -1,5 +1,5 @@
-More intelligent search
-========================
+More intelligent searching
+===========================
 
 |NGram|
 |:-:|
