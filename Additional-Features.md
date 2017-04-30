@@ -77,6 +77,15 @@ Enabled to use [Gravater](https://gravatar.com/) for Profile Image
 |:--:|
 |![image](https://cloud.githubusercontent.com/assets/1638767/25072540/d82c2ac8-230b-11e7-9455-196881fc1094.png)|
 
+
+Enabled to upload other than images
+===================================
+
+|Example|
+|:--:|
+|![example](https://cloud.githubusercontent.com/assets/1638767/25566716/ef152a46-2e19-11e7-9829-6f789be83242.png)|
+
+
 Prevents preprocessor from making bad things in code blocks
 ===========================================================
 
