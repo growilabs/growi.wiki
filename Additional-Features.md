@@ -13,6 +13,16 @@ More intelligent searching
 |:-:|
 |![gif](https://cloud.githubusercontent.com/assets/1638767/25504285/44411a0a-2bd8-11e7-92ca-01107a09d4a3.gif)|
 
+
+Enabled to save with `Ctrl+S`
+=============================
+
+|Screen Shot|
+|-|
+|![Saved successful](https://cloud.githubusercontent.com/assets/1638767/25870410/ed4b886e-353e-11e7-8926-1906f5a14d8b.png)
+Toastr is shown when saved successful|
+
+
 Enabled to create link with `[/...]`
 ======================================
 
