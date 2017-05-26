@@ -28,8 +28,8 @@ Enabled to save with `Ctrl+S`
 Toastr is shown when saved successful|
 
 
-Added the option that allows guest users to browse contents
-============================================================
+Enabled to switch whether guest users are allowed to browse contents
+=====================================================================
 
 |Option|
 |-|
