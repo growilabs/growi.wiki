@@ -10,13 +10,9 @@ Enabled to select 2 types of layout
 More intelligent searching
 ===========================
 
-|NGram|
-|:-:|
-|![search-ng](https://cloud.githubusercontent.com/assets/1638767/25486911/8e5482d4-2b9d-11e7-83a4-6ffe95d251df.png)|
-
-|Resolve Zenkaku Hankaku fluctuation|
-|:-:|
-|![search-12](https://cloud.githubusercontent.com/assets/1638767/25486915/90e8eb70-2b9d-11e7-825a-8e9b7139fa93.png)|
+|NGram|Resolve Zenkaku Hankaku fluctuation|
+|:-:|:-:|
+|![search-ng](https://cloud.githubusercontent.com/assets/1638767/25486911/8e5482d4-2b9d-11e7-83a4-6ffe95d251df.png)|![search-12](https://cloud.githubusercontent.com/assets/1638767/25486915/90e8eb70-2b9d-11e7-825a-8e9b7139fa93.png)|
 
 |Support Keyboard Navigation|
 |:-:|
@@ -30,6 +26,14 @@ Enabled to save with `Ctrl+S`
 |-|
 |![Saved successful](https://cloud.githubusercontent.com/assets/1638767/25870410/ed4b886e-353e-11e7-8926-1906f5a14d8b.png)
 Toastr is shown when saved successful|
+
+
+Added the option that allows guest users to browse contents
+============================================================
+
+|Option|
+|-|
+|![Option](https://cloud.githubusercontent.com/assets/1638767/26511821/a1511b82-429e-11e7-8789-c0e878d49d28.png)|
 
 
 Enabled to create link with `[/...]`
