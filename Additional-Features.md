@@ -71,6 +71,14 @@ Enabled to specify Custom CSS
 |[![image](https://cloud.githubusercontent.com/assets/1638767/24854470/89ed578e-1e19-11e7-90fb-f1c58e9863fd.png)](https://cloud.githubusercontent.com/assets/1638767/24854470/89ed578e-1e19-11e7-90fb-f1c58e9863fd.png)|
 
 
+Enabled to remove comment
+==========================
+
+|Example|
+|-|
+|![remove comment](https://cloud.githubusercontent.com/assets/1638767/26756152/4d2851bc-48d7-11e7-9524-8cf446915fba.png)|
+
+
 Enabled to switch whether LineBreaks option is ON/OFF
 =======================================================
 
