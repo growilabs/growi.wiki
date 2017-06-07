@@ -36,17 +36,6 @@ Enabled to switch whether guest users are allowed to browse contents
 |![Option](https://cloud.githubusercontent.com/assets/1638767/26511821/a1511b82-429e-11e7-8789-c0e878d49d28.png)|
 
 
-Enabled to create link with `[/...]`
-======================================
-
-- New square brackets syntax (`[/...]`) provides the way to create link to top level pages
-  - It was impossible with the usual angle brackets syntax (`</.../...>`)
-
-|Example|
-|-|
-|![example](https://cloud.githubusercontent.com/assets/1638767/24499933/6b266ca8-157e-11e7-99b5-60f49ad4c22c.PNG)|
-
-
 Enabled to create pages from '/'
 ==================================
 
