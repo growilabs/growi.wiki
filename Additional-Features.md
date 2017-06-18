@@ -7,6 +7,19 @@ Enabled to select 2 types of layout
 |<ul><li>Functional</li><ul><li>Collapsible Sidebar</li><li>Show and post comments in Sidebar</li><li>Collapsible Table-of-contents</li></ul></ul>|<ul><li>Simple and Clear</li><ul><li>Show and post comments from the bottom of the page</li><li>Affix Table-of-contents</li></ul></ul>|
 
 
+New Integrated NotFound Page
+=============================
+
+|Example|
+| -- |
+|[![integrated-new-page](https://user-images.githubusercontent.com/1638767/27257317-b5fc93d4-540c-11e7-884d-47edd745a9fc.gif)](https://user-images.githubusercontent.com/1638767/27257317-b5fc93d4-540c-11e7-884d-47edd745a9fc.gif)|
+
+* NotFound Page shows navbar
+  * Enable to search or create or etc..
+* List sub pages feature is integrated
+
+
+
 More intelligent searching
 ===========================
 
