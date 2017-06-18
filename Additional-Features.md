@@ -3,7 +3,7 @@ Enabled to select 2 types of layout
 
 |Crowi Classic Layout|crowi-plus Enhanced Layout (esa.io like)|
 |---|---|
-|[![layout-classic-thumb](https://cloud.githubusercontent.com/assets/1638767/26466456/c6adddb4-41c9-11e7-99f2-f0333973c5b3.gif)](![layout-classic](https://cloud.githubusercontent.com/assets/1638767/26466452/c3658abc-41c9-11e7-8408-0f5bdd08b674.gif))|[![layout-crowi-plus-thumb](https://cloud.githubusercontent.com/assets/1638767/26466467/ce7c0818-41c9-11e7-887b-8d1cdc6c6bbd.gif)](![layout-crowi-plus](https://cloud.githubusercontent.com/assets/1638767/26466465/cca1d16c-41c9-11e7-8d01-98c9635c3b97.gif))|
+|[![layout-classic-thumb](https://cloud.githubusercontent.com/assets/1638767/26466456/c6adddb4-41c9-11e7-99f2-f0333973c5b3.gif)](https://cloud.githubusercontent.com/assets/1638767/26466452/c3658abc-41c9-11e7-8408-0f5bdd08b674.gif)|[![layout-crowi-plus-thumb](https://cloud.githubusercontent.com/assets/1638767/26466467/ce7c0818-41c9-11e7-887b-8d1cdc6c6bbd.gif)](https://cloud.githubusercontent.com/assets/1638767/26466465/cca1d16c-41c9-11e7-8d01-98c9635c3b97.gif)|
 |<ul><li>Functional</li><ul><li>Collapsible Sidebar</li><li>Show and post comments in Sidebar</li><li>Collapsible Table-of-contents</li></ul></ul>|<ul><li>Simple and Clear</li><ul><li>Show and post comments from the bottom of the page</li><li>Affix Table-of-contents</li></ul></ul>|
 
 
