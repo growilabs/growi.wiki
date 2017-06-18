@@ -12,7 +12,7 @@ New Integrated NotFound Page
 
 |Example|
 | -- |
-|[![integrated-new-page](https://user-images.githubusercontent.com/1638767/27257317-b5fc93d4-540c-11e7-884d-47edd745a9fc.gif)](https://user-images.githubusercontent.com/1638767/27257317-b5fc93d4-540c-11e7-884d-47edd745a9fc.gif)|
+|[![integrated-new-page](https://user-images.githubusercontent.com/1638767/27257377-35dade9c-540f-11e7-95d2-39c383ff5670.gif)](https://user-images.githubusercontent.com/1638767/27257377-35dade9c-540f-11e7-95d2-39c383ff5670.gif)|
 
 * NotFound Page shows navbar
   * Enable to search or create or etc..
