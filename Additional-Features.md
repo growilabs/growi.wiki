@@ -32,8 +32,10 @@ More intelligent searching
 |![gif](https://cloud.githubusercontent.com/assets/1638767/25504285/44411a0a-2bd8-11e7-92ca-01107a09d4a3.gif)|
 
 
-Enabled to save with `Ctrl+S`
-=============================
+Enabled to save with keyboard shortcut
+=======================================
+
+<kbd>Ctrl+S</kbd> (<kbd>⌘+S</kbd> on Mac) to save.
 
 |Screen Shot|
 |-|
