@@ -59,6 +59,17 @@ Enabled to create pages from '/'
 |![example](https://cloud.githubusercontent.com/assets/1638767/24729671/457a9062-1a9a-11e7-88a4-18e9d0af9ce6.PNG)
 
 
+Enabled to open editing form from anywhere
+===========================================
+
+* Added an edit button to affix header
+* Added edit button to each section headers
+
+|affix header|section headers|
+|--|--|
+|![edit-from-affix](https://user-images.githubusercontent.com/1638767/27756499-0d7e8e48-5e33-11e7-954d-940f3b1600b5.png)|![edit-from-section-header](https://user-images.githubusercontent.com/1638767/27756500-0da8d4fa-5e33-11e7-9210-bdebb8c4ec8a.png)|
+
+
 Easy to copy page title to clipboard
 =====================================
 
