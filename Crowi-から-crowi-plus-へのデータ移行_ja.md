@@ -1,19 +1,25 @@
-## オンプレミス環境からの移行
+# オンプレミス環境からの移行
 
 (TBD)
 
-## [bakudankun/crowi](https://github.com/crowi/docker-crowi) から [weseek/crowi-plus-docker-compose](https://github.com/weseek/crowi-plus-docker-compose) への移行
+# [bakudankun/crowi](https://github.com/crowi/docker-crowi) から [weseek/crowi-plus-docker-compose](https://github.com/weseek/crowi-plus-docker-compose) への移行
 
-### 前準備
+## 前準備
 
 1. Crowi と crowi-plus のコンテナを起動しておく
     * 仮に、それぞれで利用しているコンテナ名、データボリューム名を以下とする(必要に応じて置き換える)
 
         |項目|Crowi|crowi-plus|
         |---|---|---|
+        |アプリケーションコンテナ|crowi_crowi_1|crowiplus_app_1|
+        |アプリケーションコンテナ用データボリューム|crowi_crowi_data|crowiplus_crowi_data|
         |MongoDB コンテナ|crowi_mongo_1|crowiplus_mongo_1|
 
-### DB のデータ移行
+## PASSWORD_SEED の抽出
+
+(TBD)
+
+## DB のデータ移行
 
 1. Crowi から mongodump を使い DB のデータのバックアップを取る
 
@@ -30,20 +36,14 @@
     ```
 
 3. crowi-plus を再起動する
+    - その際、抽出した`PASSWORD_SEED`を crowi-plus 側の起動時の環境変数(`docker-compose.yml` で指定)に設定する
 
-### アップロードファイルのデータ移行
+## アップロードファイルのデータ移行
 
 **アップロードファイルの保存先に AWS S3 を使う場合は、以下の作業は不要**
 
 - bakudankun/crowi はデフォルトでアップロードファイルをファイルシステムに保存する設定(`FILE_UPLOAD=local`)になっている
 - 同様の環境で動かすには、データを移した上で crowi-plus 側の起動時の環境変数(`docker-compose.yml` で指定)に `FILE_UPLOAD=local` を入れる
-ー 仮に、それぞれで利用しているコンテナ名、データボリューム名を以下とする(必要に応じて置き換える)
-
-        |項目|Crowi|crowi-plus|
-        |---|---|---|
-        |アプリケーションコンテナ|crowi_crowi_1|crowiplus_app_1|
-        |アプリケーションコンテナ用データボリューム|crowi_crowi_data|crowiplus_crowi_data|
-
 
 1. Crowi から uploads のバックアップを取る
 
