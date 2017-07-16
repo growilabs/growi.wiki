@@ -94,6 +94,24 @@ Enabled to remove comment
 |![remove comment](https://cloud.githubusercontent.com/assets/1638767/26756152/4d2851bc-48d7-11e7-9524-8cf446915fba.png)|
 
 
+Enabled to integrate with Slack Incoming Webhooks
+==================================================
+
+- Became easier to integrate with Slack
+
+|Admin Page|
+|---|
+|![image](https://user-images.githubusercontent.com/1638767/28246790-1357218c-6a5d-11e7-883b-c995360047d9.png)|
+
+Enabled to use [Gravater](https://gravatar.com/) for Profile Image
+=====================================================================
+
+|Personal Settings Page|
+|:--:|
+|![image](https://cloud.githubusercontent.com/assets/1638767/25072540/d82c2ac8-230b-11e7-9455-196881fc1094.png)|
+
+
+
 Enabled to switch whether LineBreaks option is ON/OFF
 =======================================================
 
@@ -115,13 +133,6 @@ LineBreaks is useful. But sometimes annoying...|
 |:-:|
 |[![LineBreaks OFF](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)](https://cloud.githubusercontent.com/assets/1638767/24574514/011beff2-16cf-11e7-903a-7c9bdc2d6ee3.PNG)
 Awesome!|
-
-Enabled to use [Gravater](https://gravatar.com/) for Profile Image
-=====================================================================
-
-|Personal Settings Page|
-|:--:|
-|![image](https://cloud.githubusercontent.com/assets/1638767/25072540/d82c2ac8-230b-11e7-9455-196881fc1094.png)|
 
 
 Prevents preprocessor from making bad things in code blocks
