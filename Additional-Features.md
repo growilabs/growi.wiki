@@ -86,6 +86,14 @@ Enabled to specify Custom CSS
 |[![image](https://cloud.githubusercontent.com/assets/1638767/24854470/89ed578e-1e19-11e7-90fb-f1c58e9863fd.png)](https://cloud.githubusercontent.com/assets/1638767/24854470/89ed578e-1e19-11e7-90fb-f1c58e9863fd.png)|
 
 
+Enabled to inject Custom Script
+================================
+
+|Example|
+|-|
+|[![image](https://user-images.githubusercontent.com/1638767/28531161-f0e5532e-70d0-11e7-8377-8fc2ea9ca3f4.png)](https://user-images.githubusercontent.com/1638767/28531161-f0e5532e-70d0-11e7-8377-8fc2ea9ca3f4.png)|
+
+
 Enabled to remove comment
 ==========================
 
