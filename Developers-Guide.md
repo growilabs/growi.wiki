@@ -25,8 +25,84 @@ $ yarn --version
 0.27.5
 ```
 
+### Install `npm@4` globally
+
+```bash
+yarn global add npm@4
+```
+
+### Retrieve packages for crowi-plus
+
+```bash
+yarn
+```
+
+This may take a long time.
+
+
 Required Middleware
 --------------------
+
+In order to run crowi-plus, MongoDB is required at least.  
+And ElasticSearch is also needed when using full text search function.
+
+[weseek/crowi-plus-docker-compose](https://github.com/weseek/crowi-plus-docker-compose) provides an easy way to boot these middlewares.
+
+```bash
+git clone https://github.com/weseek/crowi-plus-docker-compose.git
+cd crowi-plus-docker-compose
+docker-compose -f docker-compose.dev.yml up
+```
+
+### Included Middleware and Tools in crowi-plus-docker-compose
+
+|Middleware|Port|Desc|
+|---|---|---|
+|MongoDB|27017||
+|Redis|6379||
+|ElasticSearch|9200||
+|[(TBD) mongo-express](https://github.com/mongo-express/mongo-express)||Web-based MongoDB admin interface|
+|[elasticsearch-head](https://github.com/mobz/elasticsearch-head)|9100|A web front end for an Elasticsearch cluster|
+
+
+### *NOTE: For Windows Developers*
+
+The following `Vagrantfile` may be useful.
+
+```
+Vagrant.configure(2) do |config|
+  
+  config.vm.box = "bento/ubuntu-16.04"
+
+  ## port forwarding
+  # MongoDB
+  config.vm.network "forwarded_port", guest: 27017, host: 27017, host_ip: "127.0.0.1"
+  # Redis
+  config.vm.network "forwarded_port", guest: 6379, host: 6379, host_ip: "127.0.0.1"
+  # ElasticSearch
+  config.vm.network "forwarded_port", guest: 9200, host: 9200, host_ip: "127.0.0.1"
+  # elasticsearch-head
+  config.vm.network "forwarded_port", guest: 9100, host: 9100, host_ip: "127.0.0.1"
+
+  # Provider Options
+  config.vm.provider "virtualbox" do |vb|
+
+    vb.customize ["modifyvm", :id, "--cpus", "2"]
+    vb.customize ["modifyvm", :id, "--ioapic", "on"]
+    vb.customize ["modifyvm", :id, "--memory", "4096"]
+    # see: http://qiita.com/chatii0079/items/b60abd6ab2822b49290a
+    vb.customize ["modifyvm", :id, "--cableconnected1", "on"]
+
+  end
+
+  # don't replace insecure key
+  config.ssh.insert_key = false
+end
+```
+
+
+Run the server with watching file changes
+------------------------------------------
 
 
 Configuration
@@ -39,7 +115,7 @@ Build Issues
 Building `node-sass` fail
 --------------------------
 
-### *NOTE: For Windows Users*
+### *NOTE: For Windows Developers*
 
 Depending on environment, you may get such an error outputs:
 
