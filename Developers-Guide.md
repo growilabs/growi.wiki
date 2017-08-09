@@ -1,3 +1,5 @@
+[![dev-demo](https://user-images.githubusercontent.com/1638767/29144176-ec7cac6e-7d92-11e7-87b9-ad45a3ad6e49.gif)](https://user-images.githubusercontent.com/1638767/29144180-ee00e28a-7d92-11e7-8678-16f1c99b8536.gif)
+
 Installation Requirements
 ==========================
 
