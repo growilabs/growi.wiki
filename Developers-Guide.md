@@ -102,7 +102,38 @@ end
 
 
 Run the server with watching file changes
-------------------------------------------
+=========================================
+
+Now you can launch server to develop.
+
+The most recommended developing flow is:
+
+1. `npm run build:dev:watch` to build the client and watch file changes
+    * This keeps webpack running, and trigger rebuilding the client when detects changes on file systems
+    * Reloading browser will be also triggered
+    * `Ctrl-C` to terminate
+1. `npm run server` to launch server on the another prompt
+    * This boots an Express server, and trigger restart the server when detects changes on file systems
+    * `Ctrl-C` to terminate
+1. Edit any file and save it
+
+
+List of npm commands
+=====================
+
+e.g. `npm run build`
+
+|command|desc|
+|--|--|
+|`build`|Same to `build:dev`|
+|`build:dev`|Build the client|
+|`build:dev:watch`|Watch and Re-build the client|
+|`build:prod`|Build the client for production|
+|`server`|Same to `server:dev:watch`|
+|`server:dev`|Launch the server|
+|`server:dev:watch`|Watch and Re-start the server|
+|`server:prod`|Launch the server for production|
+|`start`|Run `build:prod` and `server:prod`|
 
 
 Configuration
