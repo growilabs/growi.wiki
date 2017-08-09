@@ -25,6 +25,20 @@ $ yarn --version
 0.27.5
 ```
 
+Required Middleware
+--------------------
+
+
+Configuration
+==============
+
+
+Build Issues
+=============
+
+Building `node-sass` fail
+--------------------------
+
 ### *NOTE: For Windows Users*
 
 Depending on environment, you may get such an error outputs:
@@ -51,8 +65,3 @@ The most easiest way is to install [windows-build-tools](https://github.com/feli
 yarn global add windows-build-tools
 npm rebuild node-sass --force
 ```
-
-
-Configuration
-==============
-
