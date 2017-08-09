@@ -1,4 +1,4 @@
-[![dev-demo](https://user-images.githubusercontent.com/1638767/29137066-12fdc346-7d7a-11e7-901e-f81cc3785c7d.gif)](![dev-demo-full](https://user-images.githubusercontent.com/1638767/29137077-1d9aa2b0-7d7a-11e7-9ca1-c68176640b47.gif))
+[![dev-demo](https://user-images.githubusercontent.com/1638767/29137066-12fdc346-7d7a-11e7-901e-f81cc3785c7d.gif)](https://user-images.githubusercontent.com/1638767/29137077-1d9aa2b0-7d7a-11e7-9ca1-c68176640b47.gif)
 
 Installation Requirements
 ==========================
