@@ -3,4 +3,5 @@
 - Migration from official Crowi
   - [Crowi から crowi-plus へのデータ移行_ja](https://github.com/weseek/crowi-plus/wiki/Crowi-%E3%81%8B%E3%82%89-crowi-plus-%E3%81%B8%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C_ja)
 - [Additional Features](https://github.com/weseek/crowi-plus/wiki/Additional-Features)
+- [Developers Guide](https://github.com/weseek/crowi-plus/wiki/Developers-Guide)
 - [Questions and Answers](https://github.com/weseek/crowi-plus/wiki/Questions-and-Answers)
