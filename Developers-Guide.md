@@ -3,6 +3,13 @@
 Installation Requirements
 ==========================
 
+crowi-plus Repository
+----------------------
+
+```bash
+git clone https://github.com/weseek/crowi-plus.git
+```
+
 Dependencies to build and run server
 -------------------------------------
 
@@ -58,6 +65,8 @@ docker-compose -f docker-compose.dev.yml up
 
 ### Included Middleware and Tools in crowi-plus-docker-compose
 
+`crowi-plus.dev.yml` is the configuration file for development and includes settings for these:
+
 |Middleware|Port|Desc|
 |---|---|---|
 |MongoDB|27017||
@@ -66,6 +75,16 @@ docker-compose -f docker-compose.dev.yml up
 |[(TBD) mongo-express](https://github.com/mongo-express/mongo-express)||Web-based MongoDB admin interface|
 |[elasticsearch-head](https://github.com/mobz/elasticsearch-head)|9100|A web front end for an Elasticsearch cluster|
 
+### Configuration
+
+Edit `config/env.dev.js` of crowi-plus repository and activate following lines:
+
+```javascript
+REDIS_URL: 'redis://localhost:6379/crowi',
+ELASTICSEARCH_URI: 'http://localhost:9200/crowi',
+```
+
+then, crowi-plus will connect to Redis and ElasticSearch that are provided by crowi-plus-docker-compose
 
 ### *NOTE: For Windows Developers*
 
@@ -147,6 +166,7 @@ Configuration
 Debug
 ======
 
+(TBD)
 
 Well-known Build Problems
 ==========================
