@@ -84,7 +84,7 @@ REDIS_URL: 'redis://localhost:6379/crowi',
 ELASTICSEARCH_URI: 'http://localhost:9200/crowi',
 ```
 
-then, crowi-plus will connect to Redis and ElasticSearch that are provided by crowi-plus-docker-compose
+then, crowi-plus will connect to Redis and ElasticSearch that are provided by crowi-plus-docker-compose.
 
 
 Appendix
