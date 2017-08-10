@@ -56,7 +56,19 @@ Enabled to create pages from '/'
 
 |Example|
 |-|
-|![example](https://cloud.githubusercontent.com/assets/1638767/24729671/457a9062-1a9a-11e7-88a4-18e9d0af9ce6.PNG)
+|![example](https://cloud.githubusercontent.com/assets/1638767/24729671/457a9062-1a9a-11e7-88a4-18e9d0af9ce6.PNG)|
+
+
+Added rename/delete options
+----------------------------
+
+* "Recursively" option
+* "Completely" option
+
+|Example|
+|-|
+|![rename](https://user-images.githubusercontent.com/1638767/29178517-c2a78b44-7e2c-11e7-9ab1-6dde65a18a8b.png)|
+|![delete](https://user-images.githubusercontent.com/1638767/29178542-d5a0319c-7e2c-11e7-94f9-46271a73346b.png)|
 
 
 Enabled to open editing form from anywhere
