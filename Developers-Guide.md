@@ -138,7 +138,7 @@ The most recommended developing flow is:
     * Reloading browser will be also triggered
     * `Ctrl-C` to terminate
 1. `npm run server` to launch server on the another prompt
-    * This boots an Express server, and trigger restart the server when detects changes on file systems
+    * This boots an [Express](https://github.com/expressjs/express) server, and triggers restart action when detects changes on file systems
     * `Ctrl-C` to terminate
 1. Edit any file and save it
 
