@@ -42,7 +42,11 @@ npm install
 ### 起動
 
 ```bash
-PASSWORD_SEED=somesecretstring MONGO_URI=mongodb://username:password@localhost/crowi node app.js
+export PASSWORD_SEED=somesecretstring
+export MONGO_URI=mongodb://MONGO_HOST:MONGO_PORT/crowi
+export REDIS_URL=redis://REDIS_HOST:REDIS_PORT/crowi
+export ELASTICSEARCH_URI=http://ELASTICSEARCH_HOST:ELASTICSEARCH_PORT/crowi
+node app.js
 ```
 
 ## After
@@ -61,5 +65,9 @@ npm run build:prod
 ### 起動
 
 ```bash
-PASSWORD_SEED=somesecretstring MONGO_URI=mongodb://username:password@localhost/crowi npn run server:prod
+export PASSWORD_SEED=somesecretstring                                        # 変更無し
+export MONGO_URI=mongodb://MONGO_HOST:MONGO_PORT/crowi                       # 変更無し
+export REDIS_URL=redis://REDIS_HOST:REDIS_PORT/crowi                         # 変更無し
+export ELASTICSEARCH_URI=http://ELASTICSEARCH_HOST:ELASTICSEARCH_PORT/crowi  # 変更無し
+npm run server:prod
 ```
