@@ -39,7 +39,7 @@ cd crowi
 npm install
 ```
 
-### 起動
+### 起動スクリプト例
 
 ```bash
 export PASSWORD_SEED=somesecretstring
@@ -62,7 +62,7 @@ yarn
 npm run build:prod
 ```
 
-### 起動
+### 起動スクリプト変更例
 
 ```bash
 export PASSWORD_SEED=somesecretstring                   # 変更無し
