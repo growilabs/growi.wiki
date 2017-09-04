@@ -1,2 +1,2 @@
 - [Official Crowi オンプレミスからの移行](https://github.com/weseek/crowi-plus/wiki/Official-Crowi-%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E3%83%9F%E3%82%B9%E3%81%8B%E3%82%89%E3%81%AE%E7%A7%BB%E8%A1%8C)
-- [Official Crowi on docker からのデータ移行方法_ja](https://github.com/weseek/crowi-plus/wiki/Official-Crowi-on-docker-%E3%81%8B%E3%82%89%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C%E6%96%B9%E6%B3%95_ja)
+- [Official Crowi on docker からのデータ移行方法](https://github.com/weseek/crowi-plus/wiki/Official-Crowi-on-docker-%E3%81%8B%E3%82%89%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C%E6%96%B9%E6%B3%95)
