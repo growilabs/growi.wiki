@@ -35,15 +35,18 @@ crowi-plus の docker-compose を用いたディプロイ方法である [weseek
     mongodump --host crowi_mongo_1 --db crowi --out /backup
     ```
 
-2. Crowi-plus へバックアップデータをリストアする
+2. crowi-plus へバックアップデータをリストアする
 
     ```bash
     docker run -it --rm --link crowiplus_mongo_1 --network crowiplus_default  --volume $(pwd):/backup mongo bash
     mongorestore -v --host crowiplus_mongo_1 --db crowi backup/crowi
     ```
 
-3. crowi-plus を再起動する
-    - その際、抽出した`PASSWORD_SEED`を crowi-plus 側の起動時の環境変数(`docker-compose.yml` で指定)に設定する
+3. `PASSWORD_SEED` のセット
+    - 抽出した`PASSWORD_SEED`を crowi-plus 側の起動時の環境変数(`docker-compose.yml` で指定)に設定する
+
+3. crowi-plus を再起動
+
 
 # アップロードファイルのデータ移行
 
@@ -58,7 +61,7 @@ crowi-plus の docker-compose を用いたディプロイ方法である [weseek
     docker run --rm -v crowi_crowi_data:/data -v $(pwd):/backup bakudankun/crowi cp -rp /data /backup
     ```
 
-2. Crowi-plus へバックアップデータをリストアする
+2. crowi-plus へバックアップデータをリストアする
 
     ```bash
     docker run --rm -v crowiplus_crowi_data:/data -v $(pwd):/backup crowiplus_app_1 cp -rp /backup/uploads /data/
