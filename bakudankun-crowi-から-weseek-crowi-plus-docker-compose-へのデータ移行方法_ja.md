@@ -1,10 +1,12 @@
-# オンプレミス環境からの移行
+# 概要
 
-(TBD)
+- オフィシャル Crowi の docker image、[bakudankun/crowi](https://github.com/crowi/docker-crowi) を利用している環境から、  
+crowi-plus の docker-compose を用いたディプロイ方法である [weseek/crowi-plus-docker-compose](https://github.com/weseek/crowi-plus-docker-compose) への切り替えを想定
+- その際、以下のデータ移行を伴うことになる
+    - MongoDB コンテナのデータボリュームからデータを吸い出し、リストアする
+    - アプリケーションコンテナのデータボリュームからアップロードファイルデータを吸い出し、リストアする
 
-# [bakudankun/crowi](https://github.com/crowi/docker-crowi) から [weseek/crowi-plus-docker-compose](https://github.com/weseek/crowi-plus-docker-compose) への移行
-
-## 前準備
+# 前準備
 
 1. Crowi と crowi-plus のコンテナを起動しておく
     * 仮に、それぞれで利用しているコンテナ名、データボリューム名を以下とする(必要に応じて置き換える)
@@ -24,7 +26,7 @@
     (TBD)
     ```
 
-## DB のデータ移行
+# DB のデータ移行
 
 1. Crowi から mongodump を使い DB のデータのバックアップを取る
 
@@ -43,7 +45,7 @@
 3. crowi-plus を再起動する
     - その際、抽出した`PASSWORD_SEED`を crowi-plus 側の起動時の環境変数(`docker-compose.yml` で指定)に設定する
 
-## アップロードファイルのデータ移行
+# アップロードファイルのデータ移行
 
 **アップロードファイルの保存先に AWS S3 を使う場合は、以下の作業は不要**
 
