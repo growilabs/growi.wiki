@@ -9,7 +9,7 @@
 
 - [README.md#dependencies](https://github.com/weseek/crowi-plus/blob/master/README.md#dependencies) を参考に、node.js, npm, yarn をセットアップする
   - node.js はそのままでOK
-  - npm は `npm@4` をインストール
+  - npm は `npm@5` をインストール
   - yarn は新規インストール
 
 # ElasticSearch のバージョンアップ及びプラグイン追加
