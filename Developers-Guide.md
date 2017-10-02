@@ -28,10 +28,10 @@ $ node -v
 v6.11.3
 
 $ npm -v
-5.4.2
+4.6.1
 
 $ yarn --version
-1.0.2
+1.1.0
 ```
 
 ### Install `npm@4` globally
