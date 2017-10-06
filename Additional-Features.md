@@ -32,12 +32,12 @@ More intelligent searching
 |![gif](https://cloud.githubusercontent.com/assets/1638767/25504285/44411a0a-2bd8-11e7-92ca-01107a09d4a3.gif)|
 
 
-Enable to page select deletion in search result.
+Enable to delete some pages with selection in search result.
 ===========================
 
 |Deletion Mode|
 |:-:|
-|![gif](https://cloud.githubusercontent.com/assets/1638767/25504285/44411a0a-2bd8-11e7-92ca-01107a09d4a3.gif)|
+|![gif](https://user-images.githubusercontent.com/8895367/31264570-03be0dac-aaa5-11e7-8ca2-94d6ed3219cc.gif)|
 
 
 Enabled to save with keyboard shortcut
