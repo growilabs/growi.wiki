@@ -96,10 +96,25 @@ The following `Vagrantfile` may be useful.
 
 ```
 Vagrant.configure(2) do |config|
-  
-  config.vm.box = "bento/ubuntu-16.04"
+  config.vm.box = "envimation/ubuntu-xenial-docker"
+
+  ## provision
+  # change mirror
+  #config.vm.provision "shell", inline: <<-SHELL
+  #  sed -i.bak -e "s%http://archive.ubuntu.com/ubuntu/%http://ftp.iij.ad.jp/pub/linux/ubuntu/archive/%g" /etc/apt/sources.list
+  #SHELL
+  # install packages
+  config.vm.provision :shell, :inline => "apt-get update && apt-get install -q -y tmux git nano less"
+  # clone crowi-plus-docker-compose for development
+  config.vm.provision :shell, privileged: false, inline: <<-SHELL
+    git clone -q https://github.com/weseek/crowi-plus-docker-compose.git crowi-plus
+  SHELL
 
   ## port forwarding
+  # HTTPS Proxy
+  #config.vm.network "forwarded_port", guest: 443, host: 443, host_ip: "127.0.0.1"
+  # App
+  #config.vm.network "forwarded_port", guest: 3000, host: 3000, host_ip: "127.0.0.1"
   # MongoDB
   config.vm.network "forwarded_port", guest: 27017, host: 27017, host_ip: "127.0.0.1"
   # Redis
@@ -111,13 +126,7 @@ Vagrant.configure(2) do |config|
 
   # Provider Options
   config.vm.provider "virtualbox" do |vb|
-
-    vb.customize ["modifyvm", :id, "--cpus", "2"]
-    vb.customize ["modifyvm", :id, "--ioapic", "on"]
-    vb.customize ["modifyvm", :id, "--memory", "4096"]
-    # see: http://qiita.com/chatii0079/items/b60abd6ab2822b49290a
-    vb.customize ["modifyvm", :id, "--cableconnected1", "on"]
-
+    vb.customize ["modifyvm", :id, "--memory", "1024"]
   end
 
   # don't replace insecure key
