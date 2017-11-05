@@ -94,7 +94,7 @@ Appendix
 
 The following `Vagrantfile` may be useful.
 
-```
+```ruby
 Vagrant.configure(2) do |config|
   config.vm.box = "envimation/ubuntu-xenial-docker"
 
