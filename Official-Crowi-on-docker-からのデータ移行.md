@@ -42,6 +42,8 @@ crowi-plus の docker-compose を用いたディプロイ方法である [weseek
     mongorestore -v --host crowiplus_mongo_1 --db crowi backup/crowi
     ```
 
+    [要調査] ユニーク制約に引っかかるかもしれない
+
 3. `PASSWORD_SEED` のセット
     - 抽出した`PASSWORD_SEED`を crowi-plus 側の起動時の環境変数(`docker-compose.yml` で指定)に設定する
 
