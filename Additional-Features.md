@@ -68,7 +68,7 @@ Enabled to create pages from '/'
 
 
 Added rename/delete options
-----------------------------
+============================
 
 * "Recursively" option
 * "Completely" option
@@ -77,6 +77,14 @@ Added rename/delete options
 |-|
 |![rename](https://user-images.githubusercontent.com/1638767/29178517-c2a78b44-7e2c-11e7-9ab1-6dde65a18a8b.png)|
 |![delete](https://user-images.githubusercontent.com/1638767/29178542-d5a0319c-7e2c-11e7-94f9-46271a73346b.png)|
+
+
+Duplicate Page
+=================
+|Example|
+|-|
+|![image](https://user-images.githubusercontent.com/1638767/33528412-447d5bdc-d8a3-11e7-8cb7-d6208ac8f35a.png)|
+
 
 
 Enabled to open editing form from anywhere
