@@ -98,14 +98,14 @@ The following `Vagrantfile` may be useful.
 Vagrant.configure(2) do |config|
   config.vm.box = "envimation/ubuntu-xenial-docker"
 
-  ## provision
-  # change mirror
+  #### provision
+  ### change mirror (activate if you need)
   #config.vm.provision "shell", inline: <<-SHELL
   #  sed -i.bak -e "s%http://archive.ubuntu.com/ubuntu/%http://ftp.iij.ad.jp/pub/linux/ubuntu/archive/%g" /etc/apt/sources.list
   #SHELL
-  # install packages
+  ### install packages
   config.vm.provision :shell, :inline => "apt-get update && apt-get install -q -y tmux git nano less"
-  # clone crowi-plus-docker-compose for development
+  ### clone crowi-plus-docker-compose for development
   config.vm.provision :shell, privileged: false, inline: <<-SHELL
     git clone -q https://github.com/weseek/crowi-plus-docker-compose.git crowi-plus
   SHELL
