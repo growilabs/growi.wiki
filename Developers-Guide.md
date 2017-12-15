@@ -31,7 +31,7 @@ $ npm -v
 4.6.1
 
 $ yarn --version
-1.1.0
+1.2.1
 ```
 
 ### Install `npm@4` globally
