@@ -25,13 +25,13 @@ It is recommended to use node.js version manager like [nodebrew](https://github.
 
 ```bash
 $ node -v
-v6.11.3
+v6.12.2
 
 $ npm -v
 4.6.1
 
 $ yarn --version
-1.2.1
+1.3.2
 ```
 
 ### Install `npm@4` globally
