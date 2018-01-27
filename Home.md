@@ -13,7 +13,7 @@ Table of Contents
 ドキュメント整備で Contribute してくださる方を募集しています。  
 インストール方法や便利な使い方、他ツールからの移行方法など、なんでも構いません。
 
-また、和訳・英訳が可能な方も募集中です。
+また、和訳・英訳・既存文書の添削が可能な方も募集中です。
 
 興味のある方は [crowi-plus Slack Workspace](https://crowi-plus-slackin.weseek.co.jp/) まで。
 
