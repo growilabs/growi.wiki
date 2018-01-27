@@ -1,3 +1,6 @@
+Table of Contents
+-----------------
+
 - [Correspondence table with official version](https://github.com/weseek/crowi-plus/wiki/Correspondence-table-with-official-version)
 - [Run crowi-plus with Docker Compose](https://github.com/weseek/crowi-plus/wiki/Run-crowi-plus-with-Docker-Compose)
 - [Migration Guide from Official Crowi](https://github.com/weseek/crowi-plus/wiki/Migration-Guide-from-Official-Crowi)
@@ -6,3 +9,9 @@
 - [Additional Features](https://github.com/weseek/crowi-plus/wiki/Additional-Features)
 - [Developers Guide](https://github.com/weseek/crowi-plus/wiki/Developers-Guide)
 - [Questions and Answers](https://github.com/weseek/crowi-plus/wiki/Questions-and-Answers)
+
+
+Shortcut links for maintainer
+-----------------------------
+
+- [Create PR to release](https://github.com/weseek/crowi-plus/compare/release...weseek:master)
