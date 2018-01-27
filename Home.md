@@ -10,8 +10,12 @@ Table of Contents
 - [Developers Guide](https://github.com/weseek/crowi-plus/wiki/Developers-Guide)
 - [Questions and Answers](https://github.com/weseek/crowi-plus/wiki/Questions-and-Answers)
 
-和訳・英訳で Contribute してくださる方募集中です。  
-興味のある方は [Slack Team に参加](https://crowi-plus-slackin.weseek.co.jp/) してください。
+ドキュメント整備で Contribute してくださる方を募集しています。  
+インストール方法や便利な使い方、他ツールからの移行方法など、なんでも構いません。
+
+また、和訳・英訳が可能な方も募集中です。
+
+興味のある方は [crowi-plus Slack Workspace](https://crowi-plus-slackin.weseek.co.jp/) まで。
 
 Shortcut links for maintainer
 -----------------------------
