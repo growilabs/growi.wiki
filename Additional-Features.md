@@ -49,6 +49,13 @@ Highlight Terms
 |-|
 |![Highlight Terms](https://user-images.githubusercontent.com/1638767/35504348-2fb4336a-0526-11e8-81b9-2579b2cae862.gif)|
 
+Theme Selector
+--------------
+|Theme Selector|
+|-|
+|![Theme Selector](https://user-images.githubusercontent.com/1638767/35506125-9fafc6ca-052b-11e8-811f-b842e34f59bb.gif)|
+
+
 Keyboard Shortcuts
 ===================
 
