@@ -49,15 +49,12 @@ Highlight Terms
 |-|
 |![Highlight Terms](https://user-images.githubusercontent.com/1638767/35504348-2fb4336a-0526-11e8-81b9-2579b2cae862.gif)|
 
-Save with keyboard shortcut
----------------------------------------
+Keyboard Shortcuts
+===================
 
-<kbd>Ctrl+S</kbd> (<kbd>⌘+S</kbd> on Mac) to save.
-
-|Screen Shot|
+|Shortcuts Help|
 |-|
-|![Saved successful](https://cloud.githubusercontent.com/assets/1638767/25870410/ed4b886e-353e-11e7-8926-1906f5a14d8b.png)
-Toastr is shown when saved successful|
+|![Shortcuts Help](https://user-images.githubusercontent.com/1638767/35505428-74321748-0529-11e8-82df-12e2d4341b93.png)|
 
 
 Enabled to switch whether guest users are allowed to browse contents
