@@ -199,3 +199,11 @@ emoji, linker, etc... is working in code blocks unfortunately...|
 |:-:|
 |[![crowi-plus](https://cloud.githubusercontent.com/assets/1638767/25067843/a3a1ce10-228a-11e7-9692-bac3bbc33203.png)](https://cloud.githubusercontent.com/assets/1638767/25067843/a3a1ce10-228a-11e7-9692-bac3bbc33203.png)
 Everything is fine!|
+
+
+Enable to search exists pages when input new page name to create.
+=================================================================
+
+|Example|
+|:-:|
+|![gif](https://user-images.githubusercontent.com/32702772/35512909-a895601a-0544-11e8-94f0-3f42438f314a.gif)|
