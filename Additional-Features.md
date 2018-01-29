@@ -72,12 +72,19 @@ Enabled to switch whether guest users are allowed to browse contents
 |![Option](https://cloud.githubusercontent.com/assets/1638767/26511821/a1511b82-429e-11e7-8789-c0e878d49d28.png)|
 
 
-Enabled to create pages from '/'
+Enabled to create new page from '/'
 ==================================
 
 |Example|
 |-|
 |![example](https://cloud.githubusercontent.com/assets/1638767/24729671/457a9062-1a9a-11e7-88a4-18e9d0af9ce6.PNG)|
+
+Suggest pages path when creating new page
+=================================================================
+
+|Example|
+|:-:|
+|![gif](https://user-images.githubusercontent.com/32702772/35512909-a895601a-0544-11e8-94f0-3f42438f314a.gif)|
 
 
 Added rename/delete options
@@ -199,11 +206,3 @@ emoji, linker, etc... is working in code blocks unfortunately...|
 |:-:|
 |[![crowi-plus](https://cloud.githubusercontent.com/assets/1638767/25067843/a3a1ce10-228a-11e7-9692-bac3bbc33203.png)](https://cloud.githubusercontent.com/assets/1638767/25067843/a3a1ce10-228a-11e7-9692-bac3bbc33203.png)
 Everything is fine!|
-
-
-Enable to search exists pages when input new page name to create.
-=================================================================
-
-|Example|
-|:-:|
-|![gif](https://user-images.githubusercontent.com/32702772/35512909-a895601a-0544-11e8-94f0-3f42438f314a.gif)|
