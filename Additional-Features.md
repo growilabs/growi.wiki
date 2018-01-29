@@ -40,8 +40,17 @@ Enable to delete some pages with selection in search result.
 |![gif](https://user-images.githubusercontent.com/8895367/31264570-03be0dac-aaa5-11e7-8ca2-94d6ed3219cc.gif)|
 
 
-Enabled to save with keyboard shortcut
-=======================================
+Enhanced Editor
+================
+
+Highlight Terms
+----------------
+|Screen Shot|
+|-|
+|![Highlight Terms](https://user-images.githubusercontent.com/1638767/35504348-2fb4336a-0526-11e8-81b9-2579b2cae862.gif)|
+
+Save with keyboard shortcut
+---------------------------------------
 
 <kbd>Ctrl+S</kbd> (<kbd>⌘+S</kbd> on Mac) to save.
 
