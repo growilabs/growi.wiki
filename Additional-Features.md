@@ -84,7 +84,7 @@ Suggest pages path when creating new page
 
 |Example|
 |:-:|
-|![gif](https://user-images.githubusercontent.com/32702772/35512909-a895601a-0544-11e8-94f0-3f42438f314a.gif)|
+|![gif](https://user-images.githubusercontent.com/32702772/35544190-79492ed2-05ac-11e8-91e7-fdf66014c2d6.gif)|
 
 
 Added rename/delete options
