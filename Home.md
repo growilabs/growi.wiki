@@ -21,3 +21,4 @@ Shortcut links for maintainer
 -----------------------------
 
 - [Create PR to release](https://github.com/weseek/crowi-plus/compare/release...weseek:master)
+- [Publish RC version](https://github.com/weseek/crowi-plus/wiki/Publish-RC-version)
