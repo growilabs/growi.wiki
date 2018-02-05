@@ -1,0 +1,17 @@
+[weseek/crowi-plus](https://github.com/weseek/crowi-plus)
+
+1. Set the version to `package.json`
+1. Release
+    1. Go to https://github.com/weseek/crowi-plus/releases/new
+    1. Input version
+    1. Check to `This is a pre-release`
+
+[weseek/crowi-plus-docker](https://github.com/weseek/crowi-plus-docker)
+
+1. Checkout `master` branch
+1. Create a new branch named `rc/vX.X.X` and push it
+1. Release
+    1. Go to https://github.com/weseek/crowi-plus-docker/releases/new
+    1. Input version
+    1. Check to `This is a pre-release`
+
