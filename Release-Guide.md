@@ -1,3 +1,5 @@
+# Publish RC version
+
 ## [weseek/crowi-plus](https://github.com/weseek/crowi-plus)
 
 1. Checkout the branch to release
