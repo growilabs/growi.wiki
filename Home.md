@@ -8,6 +8,7 @@ Table of Contents
   - [Official Crowi on docker からのデータ移行](https://github.com/weseek/crowi-plus/wiki/Official-Crowi-on-docker-%E3%81%8B%E3%82%89%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C)
 - [Additional Features](https://github.com/weseek/crowi-plus/wiki/Additional-Features)
 - [Developers Guide](https://github.com/weseek/crowi-plus/wiki/Developers-Guide)
+- [Release Guide](https://github.com/weseek/crowi-plus/wiki/Release-Guide)
 - [Questions and Answers](https://github.com/weseek/crowi-plus/wiki/Questions-and-Answers)
 
 ドキュメント整備で Contribute してくださる方を募集しています。  
@@ -21,4 +22,3 @@ Shortcut links for maintainer
 -----------------------------
 
 - [Create PR to release](https://github.com/weseek/crowi-plus/compare/release...weseek:master)
-- [Publish RC version](https://github.com/weseek/crowi-plus/wiki/Publish-RC-version)
