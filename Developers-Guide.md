@@ -206,7 +206,7 @@ Run `npm rebuild node-sass --force` to build the binding for your current enviro
 ```
 
 In order to solve this problem, it is necessary to rebuild `node-sass` package, which requires python 2.7.
-The most easiest way is to install [windows-build-tools](https://github.com/felixrieseberg/windows-build-tools) globally.
+The easiest way is to install [windows-build-tools](https://github.com/felixrieseberg/windows-build-tools) globally.
 
 ```bash
 yarn global add windows-build-tools
