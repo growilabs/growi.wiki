@@ -46,13 +46,13 @@ yarn global add npm@4
 yarn
 ```
 
-This may take a long time.
+This may take a few minutes.
 
 Preparing Data Stores
 ======================
 
-In order to run crowi-plus, MongoDB is required at least.  
-And ElasticSearch is also needed when using full text search function.
+In order to run crowi-plus, at least MongoDB is required.  
+Also, ElasticSearch is needed when using full text search function.
 
 [weseek/crowi-plus-docker-compose](https://github.com/weseek/crowi-plus-docker-compose) provides an easy way to boot these servers.
 
