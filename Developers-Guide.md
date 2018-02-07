@@ -48,7 +48,7 @@ yarn
 
 This may take a long time.
 
-Data Stores Preparation
+Preparing Data Stores
 ======================
 
 In order to run crowi-plus, MongoDB is required at least.  
@@ -73,7 +73,7 @@ docker-compose -f docker-compose.dev.yml up
 |[elasticsearch-head](https://github.com/mobz/elasticsearch-head)|9100|A web front end for an Elasticsearch cluster|
 
 
-Configure crowi-plus
+Configurating crowi-plus
 ---------------------
 
 Edit `config/env.dev.js` of crowi-plus repository and activate following lines:
