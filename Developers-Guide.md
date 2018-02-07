@@ -19,7 +19,7 @@ crowi-plus requires following tools.
 - npm
 - yarn
 
-It is recommended to use node.js version manager like [nodebrew](https://github.com/hokaccha/nodebrew) or [nodist](https://github.com/marcelklehr/nodist).
+It is advised to use node.js version manager like [nodebrew](https://github.com/hokaccha/nodebrew) or [nodist](https://github.com/marcelklehr/nodist).
 
 ### Versions confirmed to work
 
@@ -48,8 +48,7 @@ yarn
 
 This may take a long time.
 
-
-Preparing Data Stores
+Data Stores Preparation
 ======================
 
 In order to run crowi-plus, MongoDB is required at least.  
