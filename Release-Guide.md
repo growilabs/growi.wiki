@@ -23,6 +23,6 @@
 1. Commit and push
 1. Release
     1. Go to https://github.com/weseek/crowi-plus-docker/releases/new
-    1. Input version
+    1. Input version **and select the target branch correctly**
     1. Check to `This is a pre-release`
 
