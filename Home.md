@@ -4,7 +4,7 @@ Table of Contents
 - [Correspondence table with Crowi version](https://github.com/weseek/growi/wiki/Correspondence-table-with-Crowi-version)
 - [Run with Docker Compose](https://github.com/weseek/growi/wiki/Run-with-Docker-Compose)
 - [Migration Guide from Crowi](https://github.com/weseek/growi/wiki/Migration-Guide-from-Crowi)
-  - [Crowi オンプレミスからの移行](https://github.com/weseek/growis/wiki/https://github.com/weseek/growi/wiki/https://github.com/weseek/growi/wiki/Crowi-%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E3%83%9F%E3%82%B9%E3%81%8B%E3%82%89%E3%81%AE%E7%A7%BB%E8%A1%8C)
+  - [Crowi オンプレミスからの移行](https://github.com/weseek/growi/wiki/Crowi-%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E3%83%9F%E3%82%B9%E3%81%8B%E3%82%89%E3%81%AE%E7%A7%BB%E8%A1%8C)
   - [Crowi on docker からのデータ移行](https://github.com/weseek/growi/wiki/Crowi-on-docker-%E3%81%8B%E3%82%89%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C)
 - [Additional Features](https://github.com/weseek/growi/wiki/Additional-Features)
 - [Developers Guide](https://github.com/weseek/growi/wiki/Developers-Guide)
