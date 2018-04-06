@@ -3,17 +3,17 @@
 Installation Requirements
 ==========================
 
-crowi-plus Repository
+GROWI Repository
 ----------------------
 
 ```bash
-git clone https://github.com/weseek/crowi-plus.git
+git clone https://github.com/weseek/growi.git
 ```
 
 Dependencies to build and run server
 -------------------------------------
 
-crowi-plus requires following tools.
+GROWI requires following tools.
 
 - node.js
 - npm
@@ -25,19 +25,13 @@ It is advised to use node.js version manager like [nodebrew](https://github.com/
 
 ```bash
 $ node -v
-v6.12.2
+v8.11.1
 
 $ npm -v
-4.6.1
+5.6.0
 
 $ yarn --version
-1.3.2
-```
-
-### Install `npm@4` globally
-
-```bash
-yarn global add npm@4
+1.5.1
 ```
 
 ### Retrieve packages for crowi-plus
@@ -51,18 +45,18 @@ This may take a few minutes.
 Preparing Data Stores
 ======================
 
-In order to run crowi-plus, at least MongoDB is required.  
+In order to run GROWI, at least MongoDB is required.  
 Also, ElasticSearch is needed when using full text search function.
 
-[weseek/crowi-plus-docker-compose](https://github.com/weseek/crowi-plus-docker-compose) provides an easy way to boot these servers.
+[weseek/growi-docker-compose](https://github.com/weseek/growi-docker-compose) provides an easy way to boot these servers.
 
 ```bash
-git clone https://github.com/weseek/crowi-plus-docker-compose.git
-cd crowi-plus-docker-compose
+git clone https://github.com/weseek/growi-docker-compose.git
+cd growi-docker-compose
 docker-compose -f docker-compose.dev.yml up
 ```
 
-`crowi-plus.dev.yml` is the configuration file for development and includes settings for these:
+`docker-compose.dev.yml` is the configuration file for development and includes settings for these:
 
 |Product|Port|Desc|
 |---|---|---|
@@ -73,17 +67,17 @@ docker-compose -f docker-compose.dev.yml up
 |[elasticsearch-head](https://github.com/mobz/elasticsearch-head)|9100|A web front end for an Elasticsearch cluster|
 
 
-Configurating crowi-plus
----------------------
+Configurating GROWI for development
+------------------------------------
 
-Edit `config/env.dev.js` of crowi-plus repository and activate following lines:
+Edit `config/env.dev.js` of growi repository and activate following lines:
 
 ```javascript
-REDIS_URL: 'redis://localhost:6379/crowi',
-ELASTICSEARCH_URI: 'http://localhost:9200/crowi',
+REDIS_URL: 'redis://localhost:6379/growi',
+ELASTICSEARCH_URI: 'http://localhost:9200/growi',
 ```
 
-then, crowi-plus will connect to Redis and ElasticSearch that are provided by crowi-plus-docker-compose.
+then, growi will connect to Redis and ElasticSearch that are provided by growi-docker-compose.
 
 
 Appendix
@@ -106,7 +100,7 @@ Vagrant.configure(2) do |config|
   config.vm.provision :shell, :inline => "apt-get update && apt-get install -q -y tmux git nano less"
   ### clone crowi-plus-docker-compose for development
   config.vm.provision :shell, privileged: false, inline: <<-SHELL
-    git clone -q https://github.com/weseek/crowi-plus-docker-compose.git crowi-plus
+    git clone -q https://github.com/weseek/growi-docker-compose.git
   SHELL
 
   ## port forwarding
@@ -141,7 +135,7 @@ Now you can launch server to develop.
 
 The most recommended developing flow is:
 
-1. `npm run build:dev:watch` to build the client and watch file changes
+1. `npm run build` to build the client and watch file changes
     * This keeps webpack running, and trigger rebuilding the client when detects changes on file systems
     * Reloading browser will be also triggered
     * `Ctrl-C` to terminate
@@ -158,8 +152,8 @@ e.g. `npm run build`
 
 |command|desc|
 |--|--|
-|`build`|Same to `build:dev`|
-|`build:dev`|Build the client|
+|`build`|Same to `build:dev:watch`|
+|`build:dev`|Build the client without watching file changes|
 |`build:dev:watch`|Watch and Re-build the client|
 |`build:prod`|Build the client for production|
 |`server`|Same to `server:dev:watch`|
