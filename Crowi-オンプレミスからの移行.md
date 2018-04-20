@@ -1,15 +1,16 @@
 # 概要
 
-- オフィシャル オンプレミス **v1.6.x** から、crowi-plus オンプレミス **v2.x** への移行を想定
-- MongoDB, Redis は既存のものをそのまま利用することを想定
+- オフィシャル オンプレミス **v1.6.x** から、GROWI オンプレミス **v3.x** への移行を想定
+- MongoDB は既存のものをそのまま利用することを想定
+- Redis は既存のものをそのまま利用することを想定、もしくは利用しなくても構わない
+    - v3.0.7 以降では、REDIS_URL が設定されていない場合は MongoDB をセッションストアとして利用する
 - ElasticSearch サーバーはバージョンアップとプラグイン追加が必要となる
 
 
 # node 実行環境の準備
 
-- [README.md#dependencies](https://github.com/weseek/crowi-plus/blob/master/README.md#dependencies) を参考に、node.js, npm, yarn をセットアップする
-  - node.js はそのままでOK
-  - npm は `npm@4` をインストール
+- [README.md#dependencies](https://github.com/weseek/growi/blob/master/README.md#dependencies) を参考に、node.js, npm, yarn をセットアップする
+  - node.js は 8.x にアップグレード
   - yarn は新規インストール
 
 # ElasticSearch のバージョンアップ及びプラグイン追加
@@ -55,8 +56,8 @@ node app.js
 
 ```bash
 # clone
-git clone https://github.com/weseek/crowi-plus.git
-cd crowi-plus
+git clone https://github.com/weseek/growi.git
+cd growi
 # install dependencies and build client
 yarn
 npm run build:prod
@@ -67,7 +68,7 @@ npm run build:prod
 ```bash
 export PASSWORD_SEED=somesecretstring                   # 変更無し
 export MONGO_URI=mongodb://MONGO_HOST:MONGO_PORT/crowi  # 変更無し
-export REDIS_URL=redis://REDIS_HOST:REDIS_PORT/crowi    # 変更無し
+export REDIS_URL=redis://REDIS_HOST:REDIS_PORT/crowi    # 変更無しまたは削除
 export ELASTICSEARCH_URI=http://ES_HOST:ES_PORT/crowi   # 変更無し
 npm run server:prod
 ```
