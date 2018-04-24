@@ -1,12 +1,12 @@
-Does crowi-plus have compatibility with official Crowi?
+Does GROWI have compatibility with official Crowi?
 --------------------------------------------------------
 
 Yes.  
-You can switch to crowi-plus using the DB you used before.  
-And it is also possible to return to official Crowi without any special operation.
+You can switch to GROWI using the DB you used before.  
+And it is also possible to return to Crowi without any special operation.
 
 
-Is crowi-plus going to follow updates of official Crowi?
+Is GROWI going to follow updates of Crowi?
 --------------------------------------------------------
 
 Yes, as far as possible.
