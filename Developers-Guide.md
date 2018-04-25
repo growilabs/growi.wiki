@@ -30,11 +30,11 @@ v8.11.1
 $ npm -v
 5.6.0
 
-$ yarn --version
+$ yarn -v
 1.5.1
 ```
 
-### Retrieve packages for crowi-plus
+### Retrieve packages for building GROWI
 
 ```bash
 yarn
@@ -61,7 +61,6 @@ docker-compose -f docker-compose.dev.yml up
 |Product|Port|Desc|
 |---|---|---|
 |MongoDB|27017||
-|Redis|6379||
 |ElasticSearch|9200||
 |[(TBD) mongo-express](https://github.com/mongo-express/mongo-express)||Web-based MongoDB admin interface|
 |[elasticsearch-head](https://github.com/mobz/elasticsearch-head)|9100|A web front end for an Elasticsearch cluster|
@@ -70,14 +69,13 @@ docker-compose -f docker-compose.dev.yml up
 Configurating GROWI for development
 ------------------------------------
 
-Edit `config/env.dev.js` of growi repository and activate following lines:
+Edit `config/env.dev.js` of GROWI repository and activate following lines:
 
 ```javascript
-REDIS_URL: 'redis://localhost:6379/growi',
 ELASTICSEARCH_URI: 'http://localhost:9200/growi',
 ```
 
-then, growi will connect to Redis and ElasticSearch that are provided by growi-docker-compose.
+then, GROWI will connect to ElasticSearch that are provided by growi-docker-compose.
 
 
 Appendix
