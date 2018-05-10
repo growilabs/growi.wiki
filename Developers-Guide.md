@@ -31,7 +31,7 @@ $ npm -v
 5.6.0
 
 $ yarn -v
-1.5.1
+1.6.0
 ```
 
 ### Retrieve packages for building GROWI
