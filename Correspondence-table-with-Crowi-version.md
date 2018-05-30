@@ -1,6 +1,7 @@
 |crowi-plus|[crowi/crowi](https://github.com/crowi/crowi)|
 |:-:|:-:|
-|v2.3.9 - **latest**|v1.6.3+<br>(master branch)|
+|v3.0.0 - **latest**|v1.6.3+<br>(master branch)|
+|v2.3.9 - v2.4.4|v1.6.3+<br>(master branch)|
 |v2.2.0 - v2.3.8|v1.6.3|
 |v2.0.0 - v2.1.2|v1.6.2+<br>(master branch)|
 |v1.2.2 - v1.2.16|v1.6.2+<br>(master branch)|
