@@ -1,3 +1,11 @@
+Write comment with Markdown
+===========================
+
+| Demo |
+| ---  |
+| [![comment-with-markdown](https://user-images.githubusercontent.com/1638767/41048249-4ad8bfbc-69e9-11e8-8966-93d1d0ae3841.gif)](https://user-images.githubusercontent.com/1638767/41048249-4ad8bfbc-69e9-11e8-8966-93d1d0ae3841.gif) |
+
+
 Enabled to select 2 types of layout
 ====================================
 
