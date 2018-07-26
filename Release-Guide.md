@@ -13,7 +13,7 @@
 ## [weseek/growi-docker](https://github.com/weseek/growi-docker)
 
 1. Checkout `master` branch
-1. Create a new branch named `rc/vX.X.X-RC`
+1. Create a new branch named `rc/vX.X.X`
 1. Modify `Dockerfile`
 
     ```Dockerfile
