@@ -34,13 +34,6 @@ $ yarn -v
 1.6.0
 ```
 
-### Retrieve packages for building GROWI
-
-```bash
-yarn
-```
-
-This may take a few minutes.
 
 Preparing Data Stores
 ======================
@@ -128,6 +121,22 @@ end
 
 Run the server with watching file changes
 =========================================
+
+### Retrieve packages for building GROWI
+
+```bash
+yarn
+```
+
+This may take a few minutes.
+
+### Data migration
+
+```bash
+npm run migrate
+```
+
+### Start server
 
 Now you can launch server to develop.
 
