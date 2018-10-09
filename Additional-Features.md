@@ -6,6 +6,14 @@ Write comment with Markdown
 | [![comment-with-markdown](https://user-images.githubusercontent.com/1638767/41048249-4ad8bfbc-69e9-11e8-8966-93d1d0ae3841.gif)](https://user-images.githubusercontent.com/1638767/41048249-4ad8bfbc-69e9-11e8-8966-93d1d0ae3841.gif) |
 
 
+Edit table with Excel like GUI
+==============================
+
+| Demo |
+| ---  |
+| ![edit table with gui](https://user-images.githubusercontent.com/1638767/46668760-615ba200-cc08-11e8-821a-d8b17f3fc255.gif) |
+
+
 Enabled to select 2 types of layout
 ====================================
 
