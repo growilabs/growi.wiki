@@ -25,13 +25,13 @@ It is advised to use node.js version manager like [nodebrew](https://github.com/
 
 ```bash
 $ node -v
-v8.11.1
+v8.12.0
 
 $ npm -v
-5.6.0
+6.4.1
 
 $ yarn -v
-1.6.0
+1.9.4
 ```
 
 
