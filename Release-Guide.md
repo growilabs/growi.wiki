@@ -1,4 +1,8 @@
-# Publish RC version
+# Release GA version
+
+- [Merge master into release](https://github.com/weseek/growi/compare/release...weseek:master)
+
+# Release RC version
 
 ## [weseek/growi](https://github.com/weseek/growi)
 
