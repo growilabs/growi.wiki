@@ -17,8 +17,3 @@ Table of Contents
 また、和訳・英訳・既存文書の添削が可能な方も募集中です。
 
 興味のある方は [GROWI Slack Workspace](https://growi-slackin.weseek.co.jp/) まで。
-
-Shortcut links for maintainer
------------------------------
-
-- [Create PR to release](https://github.com/weseek/growi/compare/release...weseek:master)
