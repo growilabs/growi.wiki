@@ -9,6 +9,6 @@ Table of Contents
 External Sites
 ---------------
 
-- [GROWI Demo Site](https://demo.growi.org)
+- [GROWI Demo](https://demo.growi.org)
 - [GROWI Docs](https://docs.growi.org)
 - [GROWI Developers Wiki](https://dev.growi.org)
