@@ -58,6 +58,10 @@ Keyboard Shortcuts
 Enabled to switch whether guest users are allowed to browse contents
 =====================================================================
 
+|Example|
+|-|
+|(TBD)|
+
 
 Enabled to open editing form from anywhere
 ===========================================
@@ -83,7 +87,7 @@ Enabled to specify Custom CSS
 
 |Example|
 |-|
-||
+|(TBD)|
 
 
 Enabled to inject Custom Script
@@ -91,7 +95,8 @@ Enabled to inject Custom Script
 
 |Example|
 |-|
-||
+|(TBD)|
+
 
 
 Enabled to use [Gravater](https://gravatar.com/) for Profile Image
