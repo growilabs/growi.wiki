@@ -5,11 +5,10 @@ Table of Contents
 - [Additional Features](https://github.com/weseek/growi/wiki/Additional-Features)
 - [Release Guide](https://github.com/weseek/growi/wiki/Release-Guide)
 
-https://docs.growi.org/ のドキュメント整備をお手伝いくださる方を募集しています。  
-インストール方法や便利な使い方、他ツールからの移行方法など、なんでもOKです。
 
-また、和訳・英訳・既存文書の添削が可能な方も募集中です。  
-Transifex Project は https://www.transifex.com/weseek-inc/growi-docs
+External Sites
+---------------
 
-興味のある方は [GROWI Slack Workspace](https://growi-slackin.weseek.co.jp/) まで。  
-直接 PR を投げていただいても構いません。
+- [GROWI Demo Site](https://demo.growi.org)
+- [GROWI Docs](https://docs.growi.org)
+- [GROWI Developers Wiki](https://dev.growi.org)
