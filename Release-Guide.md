@@ -1,6 +1,6 @@
 # Release GA version
 
-- [Merge master into release](https://github.com/weseek/growi/compare/release...weseek:master)
+- [Merge master into release/current](https://github.com/weseek/growi/compare/release/current...weseek:master)
 
 # Release RC version
 
