@@ -1,3 +1,8 @@
+# Prepare for Major/Minor version update
+
+- Update `bin/github-actions/update-readme.sh`
+- Update `docker/README.md`
+
 # Release GA version
 
 1. [Merge master into release/current](https://github.com/weseek/growi/compare/release/current...weseek:master)
