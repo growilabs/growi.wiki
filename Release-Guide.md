@@ -1,10 +1,6 @@
 # Release GA version
 
 1. [Merge master into release/current](https://github.com/weseek/growi/compare/release/current...weseek:master)
-2. Pull newly generated tag (v3.x.x)
-3. Create `tmp/release-3.x.x` branch on v3.x.x tag and push
-    - "Release Docker Images" action will be triggered
-4. Clean `tmp/release-3.x.x` branches on local and GitHub
 
 # Release RC version
 
