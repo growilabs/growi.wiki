@@ -10,7 +10,7 @@
 1. Set the version to `package.json`
 1. Commit and push
 
-# Prepare for Major/Minor version update
+# Prepare for major/minor version update
 
 - Update `bin/github-actions/update-readme.sh`
 - Update `docker/README.md`
