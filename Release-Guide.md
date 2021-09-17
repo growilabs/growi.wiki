@@ -2,7 +2,10 @@
 
 ## GA version
 
-1. [Merge master into release/current](https://github.com/weseek/growi/compare/release/current...weseek:master)
+1. Make `release/current` unprotected from [Branch protection rules](https://github.com/weseek/growi/settings/branches)
+1. Find "Release vX.Y.Z" from [Pull requests](https://github.com/weseek/growi/pulls)
+1. Merge
+1. Make `release/current` protected
 
 ## RC version
 
