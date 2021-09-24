@@ -34,4 +34,4 @@
 
 ## GA version
 
-1. [Merge master into release/slackbot-proxy/current](https://github.com/weseek/growi/compare/release/slackbot-proxy/current...weseek:master)
+1. [Merge master into release/slackbot-proxy/current](https://github.com/weseek/growi/compare/release/slackbot-proxy/current...master)
