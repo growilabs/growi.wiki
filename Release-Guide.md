@@ -1,36 +1,36 @@
-# Release GROWI
+# Release @growi/app package
 
-## GA version
+## Release GA version
 
 1. Make `release/current` unprotected from [Branch protection rules](https://github.com/weseek/growi/settings/branches)
 1. Find "Release vX.Y.Z" from [Pull requests](https://github.com/weseek/growi/pulls)
 1. Merge
 1. Make `release/current` protected
 
-## RC version
+## Release RC version
 
 1. Checkout the branch to release (rc/*)
 1. Set the version to `package.json`
 1. Commit and push
 
-## Old minor version
+## Release old minor version
 
 1. Checkout the branch to development (dev/4.2.x)
 1. Checkout the branch to release (e.g. `release/4.2.y`)
 1. Commit and push
 
 
-## Prepare for major/minor version update
+## Bump major/minor version
 
 - Update `packages/app/bin/github-actions/update-readme.sh`
 - Update `packages/app/docker/README.md`
 
-### Major version only
+### The processes needed when bumping major version
 
 - Update `.github/workflows/release*.yml`
     - `CACHE_REF=weseek/growi-cache:X`
 
-# Release slackbot-proxy package
+# Release @growi/slackbot-proxy package
 
 ## GA version
 
