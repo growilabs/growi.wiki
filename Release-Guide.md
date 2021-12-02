@@ -22,6 +22,9 @@
 
 ## Bump major/minor version
 
+- Run script
+    - major: `yarn bump-versions:premajor`
+    - minor: `yarn bump-versions:preminor`
 - Update `packages/app/bin/github-actions/update-readme.sh`
 - Update `packages/app/docker/README.md`
 
