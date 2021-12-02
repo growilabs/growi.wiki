@@ -22,8 +22,8 @@
 
 ## Prepare for major/minor version update
 
-- Update `bin/github-actions/update-readme.sh`
-- Update `docker/README.md`
+- Update `packages/app/bin/github-actions/update-readme.sh`
+- Update `packages/app/docker/README.md`
 
 ### Major version only
 
