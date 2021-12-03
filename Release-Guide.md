@@ -23,8 +23,16 @@
 ## Bump major/minor version
 
 - Run script
-    - major: `yarn bump-versions:premajor`
-    - minor: `yarn bump-versions:preminor`
+    - major:
+        ```
+        yarn bump-versions:premajor
+        yarn bump-versions:slackbot-proxy
+        ```
+    - major:
+        ```
+        yarn bump-versions:preminor
+        yarn bump-versions:slackbot-proxy
+        ```
 - Update `packages/app/bin/github-actions/update-readme.sh`
 - Update `packages/app/docker/README.md`
 
