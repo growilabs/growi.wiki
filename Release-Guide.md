@@ -28,7 +28,7 @@
         yarn bump-versions:premajor
         yarn bump-versions:slackbot-proxy
         ```
-    - major:
+    - minor:
         ```
         yarn bump-versions:preminor
         yarn bump-versions:slackbot-proxy
