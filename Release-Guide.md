@@ -2,7 +2,6 @@
 
 ## Release GA version
 
-1. Make `release/current` unprotected from [Branch protection rules](https://github.com/weseek/growi/settings/branches)
 1. Find "Release vX.Y.Z" from [Pull requests](https://github.com/weseek/growi/pulls)
 1. Merge
 
