@@ -14,8 +14,6 @@
 
 ## Release old minor version
 
-1. Checkout the branch to development (dev/x.x.x)
-1. Set the version to `package.json`
 1. Create PR from dev/x.x.x into release/x.x.x
 1. Merge
 
