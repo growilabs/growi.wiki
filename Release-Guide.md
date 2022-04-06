@@ -5,7 +5,6 @@
 1. Make `release/current` unprotected from [Branch protection rules](https://github.com/weseek/growi/settings/branches)
 1. Find "Release vX.Y.Z" from [Pull requests](https://github.com/weseek/growi/pulls)
 1. Merge
-1. Make `release/current` protected
 
 ## Release RC version
 
@@ -15,9 +14,10 @@
 
 ## Release old minor version
 
-1. Checkout the branch to development (dev/4.2.x)
-1. Checkout the branch to release (e.g. `release/4.2.y`)
-1. Commit and push
+1. Checkout the branch to development (dev/x.x.x)
+1. Set the version to `package.json`
+1. Create PR from dev/x.x.x into release/x.x.x
+1. Merge
 
 
 ## Bump major/minor version
