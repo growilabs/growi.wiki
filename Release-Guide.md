@@ -8,7 +8,7 @@
 ## Release RC version
 
 1. Set the version to release to all of `package.json` on `master` branch
-    - Create PR to bump versions if you need
+    - Create PR to [bump versions](#bump-majorminor-version) if you need
 1. Checkout the branch to release (rc/*)
 1. Commit and push
 
