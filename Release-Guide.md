@@ -9,7 +9,7 @@
 
 1. Set the version to release to all of `package.json` on `master` branch
     - Create PR to bump versions if you need
-    - Use `bump-versions:*` scripts according to [#bump-majorminor-version](#bump-majorminor-version) section
+    - Follow [#bump-majorminor-version](#bump-majorminor-version) section
 1. Checkout the branch to release (rc/*)
 1. Commit and push
 
