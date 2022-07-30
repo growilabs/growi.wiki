@@ -1,1 +1,1 @@
-[here](./hoge)
+[here](../hoge)
